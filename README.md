@@ -1,7 +1,7 @@
 ### Oi!! seja bem vindo ao meu perfil 
 
 Meu nome é Thiago Costa.
-- Formado em técnico 2026 - Informática para Internet no Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul – Campus Rio Grande 💻
+- Formado em técnico integrado 2026 - Informática para Internet no Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul – Campus Rio Grande 💻
 - Cursando 1/10 semestre de Engenharia de Robôs - Universidade Federal do Rio Grande (FURG)
 - Tem experiência em ministrar aulas e facilidade no meio comunicativo e interação com alunos e profissionais. Tem proficiência em SQL (PostgreSQL - MySQL) e conhecimento em JavaScript, REACT, NodeJS, C++, Prisma, Axios,  PHP, HTML5 e CSS3.
 - Experiência como bolsista por 3 anos no Centro de Integração Tecnológica - CITec. Atuante como bolsista pesquisador no projeto habitats de inovação e empreendedorismo do IFRS, bolsista de ensino durante o projeto Cultura Maker - Fabricação Digital e monitor do curso de extensão TECNOMAKER 4.0.
